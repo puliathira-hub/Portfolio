@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: white;
+    color: black;
+}
+
+/* Navbar */
+nav {
+    background: black;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    border: 1px solid black;
+    padding: 20px;
+    width: 250px;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: white;
+    padding: 10px;
+}
+</style>
+
+<script>
+function enableEdit() {
+    document.querySelectorAll(".editable").forEach(el => {
+        el.contentEditable = true;
+        el.style.border = "1px dashed gray";
+    });
+    alert("Edit mode enabled! Click text to edit.");
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2 contenteditable="true">Puli Athira</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+    <h1 class="editable">Hello, I'm Puli Athira</h1>
+    <p class="editable">Advancing from curiosity to active learning in Neural Networks, Deep Learning, and AI ethics.</p>
+    <button onclick="enableEdit()">Edit Page</button>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <p class="editable">I am passionate about Artificial Intelligence and continuously learning new technologies.</p>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2>Education</h2>
+    <p class="editable">10th: 84.6%</p>
+    <p class="editable">Intermediate: 971</p>
+    <p class="editable">B.Tech: 9.4 (Pursuing)</p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Skills</h2>
+    <p class="editable">C Language</p>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+        <div class="card editable">
+            <h3>Project 1</h3>
+            <p>Add your project description here</p>
+        </div>
+        <div class="card editable">
+            <h3>Project 2</h3>
+            <p>Add your project description here</p>
+        </div>
+    </div>
+</section>
+
+<!-- Achievements -->
+<section id="achievements">
+    <h2>Achievements</h2>
+    <p class="editable">Add your achievements here (certificates, awards, etc.)</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <span class="editable">puliayhira@gmail.com</span></p>
+    <p>Phone: <span class="editable">9392805597</span></p>
+    <p>LinkedIn: <span class="editable">Add your LinkedIn link</span></p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Puli Athira</p>
+</footer>
+
+</body>
+</html>
